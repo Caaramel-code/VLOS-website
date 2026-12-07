@@ -316,6 +316,13 @@ section {
     border-radius: 10px;
 }
 
+hr {
+  border: none;
+  border-top: 2px solid #333;
+  width: 50%;
+  margin: 20px auto;
+}
+
 /* ===== PAGINA-SPECIFIEK: samenwerking ===== */
 .partners-grid {
     display: grid;

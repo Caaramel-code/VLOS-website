@@ -1,0 +1,67 @@
+.vraag-stap h2 {
+    margin-bottom: 25px;
+}
+
+.vraag-knoppen {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.vraag-knoppen-verticaal {
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.knop {
+    background-color: var(--groen);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-family: 'Prompt', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    width: 100%;
+    max-width: 400px;
+}
+
+.knop:hover {
+    background-color: var(--donkergroen);
+}
+
+.resultaat {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.resultaat-ja {
+    background-color: var(--groen);
+    color: white;
+}
+
+.resultaat-ja a {
+    color: white;
+    text-decoration: underline;
+}
+
+.resultaat-nee {
+    background-color: var(--geel);
+    color: var(--zwart);
+}
+
+.knop-opnieuw {
+    background-color: transparent;
+    border: 2px solid currentColor;
+    margin-top: 20px;
+}
+
+.knop-opnieuw:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
